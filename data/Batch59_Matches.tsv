@@ -52,7 +52,7 @@ manchester-grand-prix-2013	Senior Men -68kg	QF	410	DENISENKO Alexey	RUS	DAEHOON 
 manchester-grand-prix-2013	Senior Men -68kg	QF	411	ASBAGHIKHANGHAH Behnam	IRI	VASILII NIKITIN	RUS	PTF	
 manchester-grand-prix-2013	Senior Men -68kg	SF	116	DENISENKO Alexey	RUS	ASBAGHIKHANGHAH Behnam	IRI	PTF	
 manchester-grand-prix-2013	Senior Men -68kg	SF	117	POTVIN Maxime	CAN	BAGHERI MOTAMED Mohammad	IRI	PTF	
-manchester-grand-prix-2013	Senior Men -68kg	F	119	POTVIN Maxime	CAN	DENISENKO Alexey	RUS	PTF	
+manchester-grand-prix-2013	Senior Men -68kg	F	119	DENISENKO Alexey	RUS	POTVIN Maxime	CAN	PTF	
 manchester-grand-prix-2013	Senior Men -80kg	R32	205	BAYGUT Ridvan	TUR	SANCHEZ Juan	PUR	PTF	
 manchester-grand-prix-2013	Senior Men -80kg	R32	206	MUHAMMAD Lutalo	GBR	QIAO Sen	CHN	PTF	
 manchester-grand-prix-2013	Senior Men -80kg	R32	207	NABIL HASSAN	JOR	ALIREZA NASSRAZADANY	IRI	GDP	
@@ -889,10 +889,10 @@ queretaro-grand-prix-final-2014	Senior Women -57kg	QF	201	CALVO GOMEZ Eva	ESP	KI
 queretaro-grand-prix-final-2014	Senior Women -57kg	QF	202	MALAK Hedaya	EGY	ZANINOVIC Ana	CRO	WDR	
 queretaro-grand-prix-final-2014	Senior Women -57kg	QF	203	HAMADA Mayu	JPN	LIBORIO Floriane	FRA	PTG	
 queretaro-grand-prix-final-2014	Senior Women -57kg	QF	204	JONES Jade	GBR	GLASNOVIC Nikita	CRO	PTF	
-queretaro-grand-prix-final-2014	Senior Women -57kg	SF	217	MALAK Hedaya	EGY	CALVO GOMEZ Eva	ESP	PTF	
+queretaro-grand-prix-final-2014	Senior Women -57kg	SF	217	CALVO GOMEZ Eva	ESP	MALAK Hedaya	EGY	PTF	
 queretaro-grand-prix-final-2014	Senior Women -57kg	SF	218	JONES Jade	GBR	HAMADA Mayu	JPN	PTF	
-queretaro-grand-prix-final-2014	Senior Women -57kg	BR	225	HAMADA Mayu	JPN	CALVO GOMEZ Eva	ESP	PTF	
-queretaro-grand-prix-final-2014	Senior Women -57kg	F	229	JONES Jade	GBR	MALAK Hedaya	EGY	PTF	
+queretaro-grand-prix-final-2014	Senior Women -57kg	BR	225	HAMADA Mayu	JPN	MALAK Hedaya	EGY	PTF	
+queretaro-grand-prix-final-2014	Senior Women -57kg	F	229	JONES Jade	GBR	CALVO GOMEZ Eva	ESP	PTF	
 queretaro-grand-prix-final-2014	Senior Women -67kg	QF	109	NIARE Haby	FRA	SEHAM ELSAWALHY	EGY	PTF	
 queretaro-grand-prix-final-2014	Senior Women -67kg	QF	110	BARYSHNIKOVA Anastasiia	RUS	ZHANG Hua	CHN	GDP	
 queretaro-grand-prix-final-2014	Senior Women -67kg	QF	111	CHUANG CHIA CHIA	TPE	AZIZOVA Farida	AZE	PTF	
