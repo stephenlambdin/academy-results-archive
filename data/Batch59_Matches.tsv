@@ -984,14 +984,14 @@ moscow-grand-prix-2015	Senior Men -80kg	R32	312	GAUN Albert	RUS	BELOV Philipp	RU
 moscow-grand-prix-2015	Senior Men -80kg	R32	313	FERREIRA Julio	POR	KOTKOV Anton	RUS	GDP	
 moscow-grand-prix-2015	Senior Men -80kg	R32	314	QIAO Sen	CHN	ADRIANO Uriel	MEX	PTF	
 moscow-grand-prix-2015	Senior Men -80kg	R16	120	COOK Aaron	MDA	ILIESCO Christopher	CAN	PTF	
-moscow-grand-prix-2015	Senior Men -80kg	R16	121	RAFALOVICH Maksim	UZB	RAFALOVICH Nikita	UZB	RSC	
+moscow-grand-prix-2015	Senior Men -80kg	R16	121	RAFALOVICH Nikita	UZB	RAFALOVICH Maksim	UZB	RSC	
 moscow-grand-prix-2015	Senior Men -80kg	R16	122	QIAO Sen	CHN	GEORGIEV Teodor	BUL	PTF	
 moscow-grand-prix-2015	Senior Men -80kg	R16	221	COULIBALY Ismael	MLI	FERREIRA Julio	POR	PTF	
 moscow-grand-prix-2015	Senior Men -80kg	R16	222	HAJIZAVAREH Masoud	IRI	MARTINEZ GARCIA Raul	ESP	PTF	
 moscow-grand-prix-2015	Senior Men -80kg	R16	223	LOPEZ Steven	USA	TAHIR GUELEC	GER	PTF	
 moscow-grand-prix-2015	Senior Men -80kg	R16	321	MUHAMMAD Lutalo	GBR	FEJZIC Damir	SRB	PTF	
 moscow-grand-prix-2015	Senior Men -80kg	R16	322	CISSE Cheick sallah	CIV	GAUN Albert	RUS	PTG	
-moscow-grand-prix-2015	Senior Men -80kg	QF	125	COOK Aaron	MDA	RAFALOVICH Maksim	UZB	PTF	
+moscow-grand-prix-2015	Senior Men -80kg	QF	125	COOK Aaron	MDA	RAFALOVICH Nikita	UZB	PTF	
 moscow-grand-prix-2015	Senior Men -80kg	QF	126	COULIBALY Ismael	MLI	QIAO Sen	CHN	PTF	
 moscow-grand-prix-2015	Senior Men -80kg	QF	326	LOPEZ Steven	USA	HAJIZAVAREH Masoud	IRI	PTF	
 moscow-grand-prix-2015	Senior Men -80kg	QF	327	CISSE Cheick sallah	CIV	MUHAMMAD Lutalo	GBR	PTF	
@@ -1048,12 +1048,12 @@ moscow-grand-prix-2015	Senior Women -49kg	R16	218	CHANATIP SONKHAM	THA	YONG Yvet
 moscow-grand-prix-2015	Senior Women -49kg	R16	219	REIS Talisca	BRA	ABAKAROVA Patimat	AZE	GDP	
 moscow-grand-prix-2015	Senior Women -49kg	R16	220	BOGDANOVIC Tijana	SRB	AZIEZ Yasmina	FRA	PTF	
 moscow-grand-prix-2015	Senior Women -49kg	R16	315	ZHAOYI LI	CHN	ZANINOVIC Lucija	CRO	PTF	
-moscow-grand-prix-2015	Senior Women -49kg	R16	316	LYCHAGINA Alexandra	RUS	IGUMENOVA Svetlana	RUS	RSC	
+moscow-grand-prix-2015	Senior Women -49kg	R16	316	IGUMENOVA Svetlana	RUS	LYCHAGINA Alexandra	RUS	RSC	
 moscow-grand-prix-2015	Senior Women -49kg	R16	317	ROMOLDANOVA Iryna	UKR	TANG SING Iris	BRA	PTF	
 moscow-grand-prix-2015	Senior Women -49kg	QF	123	YILDIRIM Rukiye	TUR	ROMOLDANOVA Iryna	UKR	PTF	
 moscow-grand-prix-2015	Senior Women -49kg	QF	225	SOHUI KIM	KOR	CHANATIP SONKHAM	THA	PTF	
 moscow-grand-prix-2015	Senior Women -49kg	QF	226	BOGDANOVIC Tijana	SRB	REIS Talisca	BRA	GDP	
-moscow-grand-prix-2015	Senior Women -49kg	QF	323	ZHAOYI LI	CHN	LYCHAGINA Alexandra	RUS	PTF	
+moscow-grand-prix-2015	Senior Women -49kg	QF	323	ZHAOYI LI	CHN	IGUMENOVA Svetlana	RUS	PTF	
 moscow-grand-prix-2015	Senior Women -49kg	SF	128	ZHAOYI LI	CHN	YILDIRIM Rukiye	TUR	GDP	
 moscow-grand-prix-2015	Senior Women -49kg	SF	129	SOHUI KIM	KOR	BOGDANOVIC Tijana	SRB	PTF	
 moscow-grand-prix-2015	Senior Women -49kg	F	134	SOHUI KIM	KOR	ZHAOYI LI	CHN	PTF	
@@ -1235,7 +1235,7 @@ samsun-grand-prix-2015	Senior Men +80kg	R32	211	SILLA Arman-Marshall	BLR	BACHMAN
 samsun-grand-prix-2015	Senior Men +80kg	R32	212	ROS GÓMEZ Daniel	ESP	GOLEC Vedran	CRO	PTF	
 samsun-grand-prix-2015	Senior Men +80kg	R32	307	LARIN Vladislav	RUS	ALI SARI	TUR	PTG	
 samsun-grand-prix-2015	Senior Men +80kg	R32	308	CHA Dong-min	KOR	HATOWSKI Piotr	POL	PTF	
-samsun-grand-prix-2015	Senior Men +80kg	R32	309	CARLO MOLFETTA	ITA	LEONARDO BASILE	ITA	WDR	
+samsun-grand-prix-2015	Senior Men +80kg	R32	309	LEONARDO BASILE	ITA	CARLO MOLFETTA	ITA	WDR	
 samsun-grand-prix-2015	Senior Men +80kg	R32	310	LAMBDIN Stephen	USA	WANROOIJ Jeroen	NED	PTF	
 samsun-grand-prix-2015	Senior Men +80kg	R32	311	N'DIAYE M'bar	FRA	YUKSEL Serdar	TUR	GDP	
 samsun-grand-prix-2015	Senior Men +80kg	R16	118	JO Chol-ho	KOR	JASUR BAYKUZIYEV	UZB	GDP	
@@ -1245,7 +1245,7 @@ samsun-grand-prix-2015	Senior Men +80kg	R16	219	LAMBDIN Stephen	USA	N'DIAYE M'ba
 samsun-grand-prix-2015	Senior Men +80kg	R16	220	MARDANI Sajjad	IRI	AMIDI Omid	IRI	WDR	
 samsun-grand-prix-2015	Senior Men +80kg	R16	221	SILLA Arman-Marshall	BLR	ISAEV Radik	AZE	PTF	
 samsun-grand-prix-2015	Senior Men +80kg	R16	317	CHA Dong-min	KOR	LARIN Vladislav	RUS	GDP	
-samsun-grand-prix-2015	Senior Men +80kg	R16	318	SHOKIN Dmitriy	UZB	CARLO MOLFETTA	ITA	PTG	
+samsun-grand-prix-2015	Senior Men +80kg	R16	318	SHOKIN Dmitriy	UZB	LEONARDO BASILE	ITA	PTG	
 samsun-grand-prix-2015	Senior Men +80kg	QF	224	SHOKIN Dmitriy	UZB	LAMBDIN Stephen	USA	PTF	
 samsun-grand-prix-2015	Senior Men +80kg	QF	225	MARDANI Sajjad	IRI	SILLA Arman-Marshall	BLR	PTF	
 samsun-grand-prix-2015	Senior Men +80kg	QF	322	WODZICH Volker	GER	CHA Dong-min	KOR	GDP	
@@ -3164,7 +3164,7 @@ manchester-grand-prix-2018	Senior Men -80kg	R32	207	COOK Aaron	MDA	BARBOSA Elvis
 manchester-grand-prix-2018	Senior Men -80kg	R32	208	RAFALOVICH Nikita	UZB	TELIKOSTOGLOU Apostolos	GRE	PTF	
 manchester-grand-prix-2018	Senior Men -80kg	R32	209	BOTTA Roberto	ITA	LIZARRAGA Rene	MEX	PTF	
 manchester-grand-prix-2018	Senior Men -80kg	R32	306	MARTINEZ GARCIA Raul	ESP	CHEN Linglong	CHN	PTF	
-manchester-grand-prix-2018	Senior Men -80kg	R32	307	RAHIMI Thomas	USA	ANAS kajji	MAR	PTF	
+manchester-grand-prix-2018	Senior Men -80kg	R32	307	RAHIMI Thomas	USA	MAHBOUBI achraf	MAR	PTF	
 manchester-grand-prix-2018	Senior Men -80kg	R32	308	SARI Yunus	TUR	CORTEN Nicholas Stefan S.	BEL	PTF	
 manchester-grand-prix-2018	Senior Men -80kg	R32	309	KOTKOV Anton	RUS	PARK Andrew	CAN	PTF	
 manchester-grand-prix-2018	Senior Men -80kg	R16	113	RAFALOVICH Nikita	UZB	BOTTA Roberto	ITA	PTF	
